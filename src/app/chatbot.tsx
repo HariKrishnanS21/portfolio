@@ -23,7 +23,7 @@ export default function ChatbotWidget() {
     setInput("");
 
     //rag
-    const res = await fetch("http://127.0.0.1:8000/chat", {
+    const res = await fetch("https://huggingface.co/spaces/HarikrishnanS21/Portfolio/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ query: input }),
